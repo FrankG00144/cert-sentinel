@@ -1,0 +1,30 @@
+{
+  "_comment": "证书巡检目标清单。复制为 targets.json 后按实际环境修改。",
+  "targets": [
+    {
+      "name": "api-gateway-prod",
+      "host": "api.example.com",
+      "port": 443,
+      "sni": "api.example.com",
+      "expect_name": "api.example.com",
+      "group": "production",
+      "critical": true
+    },
+    {
+      "name": "internal-ca-ocsp",
+      "host": "10.0.0.12",
+      "port": 8080,
+      "sni": "ocsp.internal.example.com",
+      "expect_name": "ocsp.internal.example.com",
+      "group": "internal",
+      "critical": true
+    },
+    {
+      "name": "legacy-report",
+      "host": "report.example.com",
+      "port": 443,
+      "group": "legacy",
+      "critical": false
+    }
+  ]
+}
