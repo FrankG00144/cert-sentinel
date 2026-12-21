@@ -9,7 +9,7 @@ description = "Zero-dependency TLS certificate fleet auditor with ASN.1 DER pars
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Gao Chang" }]
+authors = [{ name = "Frank G" }]
 keywords = ["tls", "x509", "pki", "sre", "observability", "devops"]
 classifiers = [
   "Development Status :: 4 - Beta",
